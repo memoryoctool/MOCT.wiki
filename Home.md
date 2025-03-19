@@ -1,1 +1,3 @@
-Welcome to the MOCT wiki!
+## Settings
+
+[Integration with Telegream](https://github.com/memoryoctool/MOCT/wiki/Integration-with-Telegream)
