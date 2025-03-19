@@ -1,4 +1,4 @@
-Integration with telegram allows you to receive notifications on you phone.
+Integration with [Telegram](https://telegram.org/) allows you to receive notifications on you phone.
 
 ![image](https://github.com/user-attachments/assets/456ace58-b379-45b9-97f2-d7c5c15ce55a)
 
